@@ -1,0 +1,83 @@
+{
+  "login": {
+    "title": "Đăng nhập",
+    "email": "Email",
+    "password": "Mật khẩu",
+    "button": "Đăng nhập"
+  },
+  "common": {
+    "language": "Ngôn ngữ"
+  },
+  "sidebar": {
+    "appName": "Workzen",
+    "navigation": {
+      "dashboard": "Dashboard",
+      "allRequests": "Tất cả yêu cầu",
+      "createRequest": "Tạo yêu cầu mới",
+      "departments": "Phòng ban",
+      "notifications": "Thông báo",
+      "settings": "Cài đặt"
+    },
+    "user": {
+      "name": "Nguyễn Văn An",
+      "department": "IT Department"
+    },
+    "languageSwitcher": {
+      "label": "Ngôn ngữ",
+      "vietnamese": "Tiếng Việt",
+      "english": "English"
+    },
+    "notifications": "Thông báo",
+    "viewAll": "Xem tất cả",
+    "search": "Tìm kiếm",
+    "noRequests": "Không tìm thấy yêu cầu",
+    "tryAgain": "Thử lại",
+    "createRequest": "Tạo yêu cầu",
+    "allRequests": "Tất cả yêu cầu",
+    "clearFilters": "Xóa bộ lọc",
+    "status": "Trạng thái",
+    "type": "Loại yêu cầu",
+    "priority": "Độ ưu tiên",
+    "department": "Phòng ban",
+    "urgent": "Khẩn cấp",
+    "high": "Cao",
+    "medium": "Trung bình",
+    "low": "Thấp",
+    "bug": "Bug",
+    "support": "Support",
+    "improvement": "Improvement",
+    "deployment": "Deployment",
+    "received": "Received",
+    "inProgress": "In Progress",
+    "waiting": "Waiting for Response",
+    "completed": "Completed",
+    "filters": "Filters",
+    "createDepartment": "Tạo phòng ban",
+    "departmentName": "Tên phòng ban",
+    "departmentCode": "Mã phòng ban",
+    "cancel": "Hủy",
+    "delete": "Xóa",
+    "deleteDepartment": "Xóa phòng ban",
+    "deleteDepartmentDescription": "Bạn có chắc chắn muốn xóa phòng ban \"{dept.name}\"? Hành động này không thể hoàn tác.",
+    "noDepartments": "Không có phòng ban",
+    "noDepartmentsDescription": "Tạo phòng ban đầu tiên để bắt đầu"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "subtitle": "Tổng quan tình trạng yêu cầu công việc",
+    "stats": {
+      "total": "Tổng yêu cầu",
+      "inProgress": "Đang xử lý",
+      "waiting": "Chờ phản hồi",
+      "completed": "Hoàn thành"
+    },
+    "charts": {
+      "status": "Phân bố trạng thái",
+      "department": "Yêu cầu theo phòng ban"
+    }
+  },
+  "requests": {
+    "recentRequests": "Yêu cầu gần đây",
+    "viewAll": "Xem tất cả"
+  }
+}

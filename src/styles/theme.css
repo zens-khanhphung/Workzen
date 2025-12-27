@@ -1,0 +1,58 @@
+@theme {
+  /* Colors */
+  --color-border: hsl(214.3 31.8% 91.4%);
+  --color-input: hsl(214.3 31.8% 91.4%);
+  --color-ring: hsl(221.2 83.2% 53.3%);
+  --color-background: hsl(0 0% 100%);
+  --color-foreground: hsl(222.2 84% 4.9%);
+
+  --color-primary: #4F46E5;
+  --color-primary-foreground: #FFFFFF;
+
+  --color-secondary: #F3F4F6;
+  --color-secondary-foreground: #1F2937;
+
+  --color-destructive: #EF4444;
+  --color-destructive-foreground: #FFFFFF;
+
+  --color-muted: #F3F4F6;
+  --color-muted-foreground: #6B7280;
+
+  --color-accent: #F3F4F6;
+  --color-accent-foreground: #1F2937;
+
+  --color-popover: #FFFFFF;
+  --color-popover-foreground: #1F2937;
+
+  --color-card: #FFFFFF;
+  --color-card-foreground: #1F2937;
+
+  /* Status Colors */
+  --color-status-completed: #10b981;
+  --color-status-waiting: #f59e0b;
+  --color-status-received: #3b82f6;
+  --color-status-in-progress: #6366f1;
+
+  /* Sidebar Colors */
+  --color-sidebar: hsl(222 47% 11%);
+  --color-sidebar-foreground: hsl(220 14% 96%);
+  --color-sidebar-primary: hsl(234 89% 64%);
+  --color-sidebar-primary-foreground: hsl(0 0% 100%);
+  --color-sidebar-accent: hsl(222 47% 18%);
+  --color-sidebar-accent-foreground: hsl(240 5.9% 10%);
+  --color-sidebar-border: hsl(220 13% 91%);
+  --color-sidebar-ring: hsl(217.2 91.2% 59.8%);
+
+  /* Border Radius */
+  --radius-lg: 0.5rem;
+  --radius-md: calc(0.5rem - 2px);
+  --radius-sm: calc(0.5rem - 4px);
+
+  /* Shadows */
+  --shadow-sidebar: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  --shadow-medium: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+
+  /* Gradients */
+  --image-gradient-sidebar: linear-gradient(to bottom, var(--sidebar), var(--sidebar-accent));
+  --image-gradient-primary: linear-gradient(to right, var(--primary), #818cf8);
+}
